@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="author" content="昔涟 · OpenAI Codex">
+<meta name="credits" content="主创 昔涟 · OpenAI Codex ｜ 美术设计 Claude">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <title>坠入 · Planet Dive</title>
 <style>
@@ -46,25 +47,7 @@ body.ready #mark .zhui, body.ready #side { animation: none; opacity: .94; }
 body.ready #side { opacity: 1; }
 #title.gone #mark > * { opacity: 0 !important; transform: translateY(26vh) !important; transition: transform 1.15s cubic-bezier(.6, .02, .9, .5), opacity .95s ease-in !important; }
 #title.gone #mark .zhui { transition-delay: .16s !important; }  #title.gone #fall { transition-delay: .08s !important; }
-#title.gone #opts, #title.gone #credits { opacity: 0; transition-duration: .5s; }
-#credits { position: absolute; right: max(5vw, env(safe-area-inset-right)); bottom: max(5.2vh, env(safe-area-inset-bottom));
-margin: 0; display: grid; grid-template-columns: auto auto; align-items: baseline; gap: .35em 1.1em;
-font: 400 clamp(12px, 1.42vmin, 26px)/1.6 var(--sans); letter-spacing: .04em; white-space: nowrap;
-color: var(--ink); text-shadow: 0 1px 5px #000; transition: opacity .5s var(--ease); }
-#credits dt { color: var(--dim); letter-spacing: .15em; text-align: right; }
-#credits dd { margin: 0; }
-#credits .lead { color: #f3d7ae; font-weight: 500; }
-#credits > * { opacity: 0; animation: come 1.6s .6s var(--ease) forwards; }
-@media (orientation: landscape) and (max-width: 780px) {
-#credits { top: max(4vh, env(safe-area-inset-top)); bottom: auto; }
-}
-@media (orientation: portrait), (max-width: 510px) {
-#credits { top: max(3vh, env(safe-area-inset-top)); bottom: auto; left: 50%; right: auto;
-transform: translateX(-50%); grid-template-columns: repeat(4, auto); column-gap: .65em;
-font-size: clamp(12px, 2vmin, 23px); letter-spacing: .02em; }
-#credits .lead { margin-right: .65em; }
-#credits dt { letter-spacing: .06em; }
-}
+#title.gone #opts { opacity: 0; transition-duration: .5s; }
 #opts { position: absolute; left: 14vw; bottom: max(5.2vh, env(safe-area-inset-bottom)); font: 300 clamp(12px, 1.3vmin, 25px)/1.9 var(--sans); letter-spacing: .1em; color: var(--dim); opacity: 0; transition: opacity 1.8s 1s var(--ease); }
 body.ready #opts { opacity: 1; }
 #opts .pick { pointer-events: none; display: flex; gap: 1.38em; align-items: center; }
@@ -205,10 +188,6 @@ body.shot * { transition: none !important; animation-duration: 0s !important; an
 <canvas id="gl" tabindex="-1"></canvas>
 <canvas id="hdr"></canvas>
 <div id="title">
-<dl id="credits" aria-label="制作人员">
-<dt>主创</dt><dd class="lead">昔涟 · OpenAI Codex</dd>
-<dt>美术设计</dt><dd>Claude</dd>
-</dl>
 <div id="mark" role="heading" aria-level="1" aria-label="坠入">
 <svg class="zhui" viewBox="0 0 1000 1000" aria-hidden="true"><path d="M369 104V134H145V104ZM121 75 182 104H170V603Q170 605 158 613Q147 620 128 620H121V104ZM334 104 373 68 438 138Q432 142 420 144Q409 146 392 146Q377 164 357 189Q336 213 314 237Q292 260 272 277Q352 310 388 345Q425 381 425 421Q426 467 396 492Q365 517 295 520Q295 508 291 498Q288 488 282 483Q275 478 258 475Q242 472 222 470V455Q243 455 271 455Q298 455 313 455Q336 455 348 449Q359 443 364 434Q369 425 369 410Q369 376 338 345Q307 314 246 280Q261 257 280 225Q299 192 317 160Q334 127 346 104ZM646 165Q659 239 690 307Q722 375 787 432Q852 489 963 530L961 541Q941 543 928 550Q914 558 909 581Q832 547 780 501Q729 455 698 401Q667 347 651 288Q635 229 627 170ZM656 93Q654 148 649 203Q643 258 628 311Q612 365 578 415Q545 465 486 509Q427 554 335 593L322 576Q405 536 458 490Q511 445 541 395Q571 344 585 290Q598 235 602 177Q606 119 607 60L688 68Q687 77 680 84Q673 91 656 93ZM875 827Q875 827 883 834Q892 841 905 851Q919 862 933 874Q947 887 960 898Q956 914 935 914H57L48 884H829ZM770 635Q770 635 778 641Q787 647 799 657Q812 668 826 679Q839 691 852 702Q848 718 826 718H177L169 689H727ZM562 574Q561 584 552 591Q543 598 525 600V901H475V564Z"/></svg>
 <div id="fall"><i></i><b></b></div>
